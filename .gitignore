@@ -1,0 +1,30 @@
+# === コンペのデータ（規約により再配布不可・絶対に含めない）===
+*.jsonl
+*.csv
+*.parquet
+*.tsv
+data/
+*_comp.jsonl
+
+# === 学習結果・重み・中間生成物 ===
+*.npy
+*.pkl
+*.pt
+*.bin
+*.safetensors
+runs/
+outputs/
+checkpoints/
+
+# === 他人の解法（比較用にDLしたもの・再配布しない）===
+compare_unzip/
+
+# === バックアップ（作業用の重複ファイル）===
+*_backup.ipynb
+
+# === Python ===
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
